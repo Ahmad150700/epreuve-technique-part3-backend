@@ -1,0 +1,6 @@
+@EpreuveTechnique_Part3BackEnd_HostAddress = http://localhost:5147
+
+GET {{EpreuveTechnique_Part3BackEnd_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
